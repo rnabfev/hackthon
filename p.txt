@@ -1,1 +1,9 @@
 hi   -----------------  Updated code 
+  -------
+
+git config user.name "NewGitHubUsername"
+git config user.email "newemail@gmail.com"
+
+git add .
+git commit -m "Add Java code"
+git push origin main
